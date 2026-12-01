@@ -1,0 +1,633 @@
+fileFormatVersion: 2
+guid: 9d912078a895aa544ae9bb024785a7c7
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Futuristic Robot Crouch Animation Sprite Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 321
+        width: 240
+        height: 403
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a4c6768f3b6ad1448178d87e43a5c06
+      internalID: 1741176677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Futuristic Robot Crouch Animation Sprite Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 349
+        width: 253
+        height: 350
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 1, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 099787b477f5b284f9651064bda4a95a
+      internalID: -303218609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Futuristic Robot Crouch Animation Sprite Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 982
+        y: 342
+        width: 275
+        height: 336
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4f67d12bad739e48ba8e58dd2ce0fe8
+      internalID: 1770114263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Futuristic Robot Crouch Animation Sprite Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 1389
+        y: 349
+        width: 253
+        height: 294
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8773111b7ce338141a50116af274ccbf
+      internalID: 1977364197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Futuristic Robot Crouch Animation Sprite Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 1537
+        y: 684
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b3055821c76e38c41831c61634194bc7
+      internalID: -2146012755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Futuristic Robot Crouch Animation Sprite Sheet_8
+      rect:
+        serializedVersion: 2
+        x: 1783
+        y: 354
+        width: 273
+        height: 275
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e9fa06a4b85adb04e8fe0d7edcd5283b
+      internalID: -1718798922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Futuristic Robot Crouch Animation Sprite Sheet_9
+      rect:
+        serializedVersion: 2
+        x: 1753
+        y: 579
+        width: 23
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7601886c5d6f50f4ea864610fb6b4bb7
+      internalID: -328857753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Futuristic Robot Crouch Animation Sprite Sheet_10
+      rect:
+        serializedVersion: 2
+        x: 1777
+        y: 579
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e72612bab89f2b44ad2c8bcbd2fd6b0
+      internalID: -1859499547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Futuristic Robot Crouch Animation Sprite Sheet_11
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 438
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5462c906a72376847bf5e32d1cd313cd
+      internalID: 1465805737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Futuristic Robot Crouch Animation Sprite Sheet_12
+      rect:
+        serializedVersion: 2
+        x: 803
+        y: 287
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 65dbcc2f45db7f8428f3131899db5ad5
+      internalID: -624531303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Futuristic Robot Crouch Animation Sprite Sheet_13
+      rect:
+        serializedVersion: 2
+        x: 1639
+        y: 279
+        width: 12
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 948902bb8f105924fbc19309f6abab9a
+      internalID: -593940431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Futuristic Robot Crouch Animation Sprite Sheet_14
+      rect:
+        serializedVersion: 2
+        x: 2002
+        y: 293
+        width: 19
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5499d855adf09ce40be5670c842caf0a
+      internalID: 640385707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Futuristic Robot Crouch Animation Sprite Sheet_16
+      rect:
+        serializedVersion: 2
+        x: 566
+        y: 16
+        width: 248
+        height: 267
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6e39b954c864634fa8a416accc102b5
+      internalID: -1666458227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Futuristic Robot Crouch Animation Sprite Sheet_17
+      rect:
+        serializedVersion: 2
+        x: 803
+        y: 281
+        width: 22
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d0994fc58e596d458aa693551400e73
+      internalID: -2049267230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Futuristic Robot Crouch Animation Sprite Sheet_18
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 18
+        width: 297
+        height: 269
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4eb5f746a2cb0bb40822e3cb3bce42d9
+      internalID: -2086738339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Futuristic Robot Crouch Animation Sprite Sheet_19
+      rect:
+        serializedVersion: 2
+        x: 1652
+        y: 278
+        width: 5
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 309b0753528e6b0438f8d9d2c47934bb
+      internalID: 166214793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Futuristic Robot Crouch Animation Sprite Sheet_20
+      rect:
+        serializedVersion: 2
+        x: 1749
+        y: 18
+        width: 293
+        height: 271
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cbf2e444edaed51488e8017dee98246e
+      internalID: -1253743148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Futuristic Robot Crouch Animation Sprite Sheet_21
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 18
+        width: 242
+        height: 258
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 553d3594f3109a14a99852bf44bae560
+      internalID: -1972415144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Futuristic Robot Crouch Animation Sprite Sheet_22
+      rect:
+        serializedVersion: 2
+        x: 2068
+        y: 275
+        width: 4
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b4e9da6cb3ff8e84c841df87da1d88cf
+      internalID: -1049505563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Futuristic Robot Crouch Animation Sprite Sheet_23
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 217
+        width: 50
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d2492a653b60f64dba3ed15f5147922
+      internalID: -1663212023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Futuristic Robot Crouch Animation Sprite Sheet_24
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 259
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e1586f7f84e2a346934f1da3294e983
+      internalID: 1350815301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Futuristic Robot Crouch Animation Sprite Sheet_25
+      rect:
+        serializedVersion: 2
+        x: 1343
+        y: 18
+        width: 292
+        height: 249
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1052540fad077d543b7f6176b9df36db
+      internalID: 2097880803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Futuristic Robot Crouch Animation Sprite Sheet_26
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 39
+        width: 32
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f6f27a01823ef348abf4dd6c25a10a7
+      internalID: -1226049613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Futuristic Robot Crouch Animation Sprite Sheet_25: 2097880803
+      Futuristic Robot Crouch Animation Sprite Sheet_5: 1700740352
+      Futuristic Robot Crouch Animation Sprite Sheet_14: 640385707
+      Futuristic Robot Crouch Animation Sprite Sheet_7: -181599094
+      Futuristic Robot Crouch Animation Sprite Sheet_4: -2146012755
+      Futuristic Robot Crouch Animation Sprite Sheet_26: -1226049613
+      Futuristic Robot Crouch Animation Sprite Sheet_11: 1465805737
+      Futuristic Robot Crouch Animation Sprite Sheet_20: -1253743148
+      Futuristic Robot Crouch Animation Sprite Sheet_9: -328857753
+      Futuristic Robot Crouch Animation Sprite Sheet_21: -1972415144
+      Futuristic Robot Crouch Animation Sprite Sheet_15: 478129909
+      Futuristic Robot Crouch Animation Sprite Sheet_16: -1666458227
+      Futuristic Robot Crouch Animation Sprite Sheet_12: -624531303
+      Futuristic Robot Crouch Animation Sprite Sheet_18: -2086738339
+      Futuristic Robot Crouch Animation Sprite Sheet_19: 166214793
+      Futuristic Robot Crouch Animation Sprite Sheet_6: -323181442
+      Futuristic Robot Crouch Animation Sprite Sheet_17: -2049267230
+      Futuristic Robot Crouch Animation Sprite Sheet_2: 1770114263
+      Futuristic Robot Crouch Animation Sprite Sheet_10: -1859499547
+      Futuristic Robot Crouch Animation Sprite Sheet_22: -1049505563
+      Futuristic Robot Crouch Animation Sprite Sheet_8: -1718798922
+      Futuristic Robot Crouch Animation Sprite Sheet_23: -1663212023
+      Futuristic Robot Crouch Animation Sprite Sheet_1: -303218609
+      Futuristic Robot Crouch Animation Sprite Sheet_24: 1350815301
+      Futuristic Robot Crouch Animation Sprite Sheet_0: 1741176677
+      Futuristic Robot Crouch Animation Sprite Sheet_13: -593940431
+      Futuristic Robot Crouch Animation Sprite Sheet_3: 1977364197
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

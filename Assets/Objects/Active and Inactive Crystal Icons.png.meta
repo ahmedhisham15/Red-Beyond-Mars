@@ -1,0 +1,2587 @@
+fileFormatVersion: 2
+guid: 78361242d11eb0d469130a3803699fe9
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_0
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 851
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3cd7d911051acd34097bdf1a471509a7
+      internalID: 1462855403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_1
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 839
+        width: 44
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b9baee3bb4aa46545b8683af8594540a
+      internalID: 67576613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_2
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 814
+        width: 60
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f8fd3ef30a23dd742afa19da2b6ca277
+      internalID: 1151853523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_3
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 839
+        width: 17
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 41c0c0a02e136504898fe071c35fb602
+      internalID: -519459710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_4
+      rect:
+        serializedVersion: 2
+        x: 1057
+        y: 790
+        width: 28
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e693930ec593dc4cb7b3a3bfe988ad8
+      internalID: -1117502579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_5
+      rect:
+        serializedVersion: 2
+        x: 1329
+        y: 812
+        width: 90
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d1cfa08208578b468e420b02924a986
+      internalID: -1904312277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_6
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 786
+        width: 53
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e2f5edc241316f43a8e105f72f1c7ba
+      internalID: -2087616374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_7
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 750
+        width: 58
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d7096196c635bbe4b92e455b351c533a
+      internalID: -572632975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_8
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 804
+        width: 41
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a148f1f4d7847664f92a38910fcb6aa6
+      internalID: 804776636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_9
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 798
+        width: 46
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ce4de13cd52b5540aa89cd628e082a8
+      internalID: -418085945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_10
+      rect:
+        serializedVersion: 2
+        x: 725
+        y: 786
+        width: 41
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 67e50e43573331c42bb5131012abc4e6
+      internalID: 357192120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_11
+      rect:
+        serializedVersion: 2
+        x: 1128
+        y: 797
+        width: 19
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 27ccaf40a3a737745959d25de06535a3
+      internalID: -7377681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_12
+      rect:
+        serializedVersion: 2
+        x: 1184
+        y: 800
+        width: 34
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bed725ff213921e498bdfd376ec7c0c4
+      internalID: -934966026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_13
+      rect:
+        serializedVersion: 2
+        x: 1307
+        y: 822
+        width: 32
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 67878c7acd2e2ca4f8a70095635c1477
+      internalID: 31592711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_14
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 804
+        width: 5
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 19132519504530643be938341d4cc999
+      internalID: 411920798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_15
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 798
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0bd96cc758579c84fb94016e12776404
+      internalID: 1199771735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_16
+      rect:
+        serializedVersion: 2
+        x: 1317
+        y: 811
+        width: 6
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 12021bfabb051124aa78215ea3b93518
+      internalID: -1894800482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_17
+      rect:
+        serializedVersion: 2
+        x: 1452
+        y: 790
+        width: 14
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7885c57d318c7b34582f430f6258e9c2
+      internalID: -173736209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_18
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 97
+        width: 579
+        height: 665
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ffc171e9784f8f9469b80fd21784278e
+      internalID: 12341563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_19
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 776
+        width: 4
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 382c3e4be9ff3944592b503dc76e6dd6
+      internalID: -1656020532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_20
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 766
+        width: 50
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b2487c8f4fd8f374ba3868d1c73852f1
+      internalID: -1365599912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_21
+      rect:
+        serializedVersion: 2
+        x: 973
+        y: 103
+        width: 584
+        height: 670
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4459af8723bcf0e4a9082bb9233a860f
+      internalID: -1680582858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_22
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 781
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b449c2cc67f0b0488a9ce91f4f6e56c
+      internalID: 1321165234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_23
+      rect:
+        serializedVersion: 2
+        x: 1337
+        y: 776
+        width: 4
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a1318aaf86f6a354b882015491ffed93
+      internalID: 528193468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_24
+      rect:
+        serializedVersion: 2
+        x: 1346
+        y: 770
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 69487dd076c3a5e47b80232f2fcb6628
+      internalID: -315410280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_25
+      rect:
+        serializedVersion: 2
+        x: 1402
+        y: 760
+        width: 15
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6588009227004ff4eabda885ba82f217
+      internalID: -930043711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_26
+      rect:
+        serializedVersion: 2
+        x: 1638
+        y: 605
+        width: 84
+        height: 204
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ccf8bff5e81a3ac49bb1cb62a353162d
+      internalID: -2043094963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_27
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 718
+        width: 59
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd89b1658e8f4984d984520edd5a1a8c
+      internalID: -1869590776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_28
+      rect:
+        serializedVersion: 2
+        x: 636
+        y: 763
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5e771581bec41ec42ae806b8d6be0779
+      internalID: -1829478643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_29
+      rect:
+        serializedVersion: 2
+        x: 1321
+        y: 770
+        width: 5
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dc134fc73508e284a84c16df518c446b
+      internalID: 1821578893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_30
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 750
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f4968c98918190742be64ee0a5ee4de4
+      internalID: 76132794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_31
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 754
+        width: 5
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 021e1571da61bcf4b9372ce9c3770e3a
+      internalID: 1829183542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_32
+      rect:
+        serializedVersion: 2
+        x: 1073
+        y: 758
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 38a988fb2180c09409fb7d1e8885413b
+      internalID: -1880654555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_33
+      rect:
+        serializedVersion: 2
+        x: 1079
+        y: 757
+        width: 4
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: db190687f775b6f4e84f169159d1c1e4
+      internalID: -2003481931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_34
+      rect:
+        serializedVersion: 2
+        x: 1410
+        y: 718
+        width: 34
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a84a78fda1676b448eec55af1bd0148
+      internalID: -446608793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_35
+      rect:
+        serializedVersion: 2
+        x: 1422
+        y: 755
+        width: 5
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e1295f61da740047a48dd6f0fc1b1f3
+      internalID: 1779426783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_36
+      rect:
+        serializedVersion: 2
+        x: 1561
+        y: 750
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6fbac95eef1f92b4d8911d8629bab400
+      internalID: -2027591237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_37
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 667
+        width: 39
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e82c0e7593c38344e805ddd81b19bb5d
+      internalID: 549446488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_38
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 710
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1719e8497acc16f479688d5599ac049e
+      internalID: 1882601880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_39
+      rect:
+        serializedVersion: 2
+        x: 819
+        y: 675
+        width: 24
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ff04ec4892dbcf34d856c0c08aded425
+      internalID: -791756357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_40
+      rect:
+        serializedVersion: 2
+        x: 846
+        y: 716
+        width: 41
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 18eeb34c4d9789548b9ef47b4753c1d0
+      internalID: -1262572051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_41
+      rect:
+        serializedVersion: 2
+        x: 1547
+        y: 716
+        width: 7
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2951630e11f476b4794bed4d151a1cad
+      internalID: -915208871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_42
+      rect:
+        serializedVersion: 2
+        x: 1557
+        y: 710
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e34769ed15ff3c0488f1b5c87fecfa85
+      internalID: -1074314672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_43
+      rect:
+        serializedVersion: 2
+        x: 763
+        y: 672
+        width: 19
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b6d4425c5e3643642b47446722792cee
+      internalID: 53104978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_44
+      rect:
+        serializedVersion: 2
+        x: 781
+        y: 697
+        width: 5
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 53d5419ded1ea7843878b88f57a05067
+      internalID: 771089109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_45
+      rect:
+        serializedVersion: 2
+        x: 898
+        y: 669
+        width: 21
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 163c327a7bff1c44d98858d3b492b60d
+      internalID: -977250168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_46
+      rect:
+        serializedVersion: 2
+        x: 1537
+        y: 688
+        width: 19
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 993b7660768490944bd079d23637c4f2
+      internalID: 83295701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_47
+      rect:
+        serializedVersion: 2
+        x: 781
+        y: 661
+        width: 26
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b4e633370780d0f4cb0f37fea8808810
+      internalID: 1522577097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_48
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 689
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ed47227d7fa6a148a54caa9a73adbfa
+      internalID: 1537772009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_49
+      rect:
+        serializedVersion: 2
+        x: 1634
+        y: 669
+        width: 11
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce51f0f687737854b8d8817b64dbb35f
+      internalID: -1229569803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_50
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 639
+        width: 44
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4368feea9e2beef488b8e9d43e0d247d
+      internalID: -1154325490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_51
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 669
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97255126f29fd7f4285e394d74674951
+      internalID: 1927657415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_52
+      rect:
+        serializedVersion: 2
+        x: 1563
+        y: 619
+        width: 30
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a286944b395e86449b8c6ebfc526f88f
+      internalID: -814030936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_53
+      rect:
+        serializedVersion: 2
+        x: 1587
+        y: 668
+        width: 4
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 142cce7c9f08ac047a03c616b0538bba
+      internalID: 1807230892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_54
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 645
+        width: 33
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e58895b3ed40bea4f83f5590e1e476d6
+      internalID: -522646827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_55
+      rect:
+        serializedVersion: 2
+        x: 1652
+        y: 667
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 25246f7e00f88ef4a93d3d52927dc7cd
+      internalID: 716975729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_56
+      rect:
+        serializedVersion: 2
+        x: 797
+        y: 645
+        width: 30
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 847ed1ba3040ad049a68ea0abfaa779c
+      internalID: 1811971637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_57
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 635
+        width: 19
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cfe48b56f9c7a484b9375d958a36c75e
+      internalID: -100204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_58
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 621
+        width: 29
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1141ec5a49fc2a74abee53dbc09d86b8
+      internalID: 912871503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_59
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 653
+        width: 5
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb7008af28ad7764d975b7463f19f7e4
+      internalID: -597495866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_60
+      rect:
+        serializedVersion: 2
+        x: 801
+        y: 629
+        width: 20
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d6820d29aadff144cbd8537eaba4e7b5
+      internalID: 730645765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_61
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 522
+        width: 24
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c92ca5a19d6abd140b1f64d25be93df2
+      internalID: 43316408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_62
+      rect:
+        serializedVersion: 2
+        x: 1618
+        y: 371
+        width: 92
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 09f38e461079edf4d8b5692fbffeafac
+      internalID: -1045146069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_63
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 468
+        width: 4
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f62cf86bdc046f74d8d237ab01c1ea6d
+      internalID: -1147992497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_64
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 324
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e5eca06cd2922d43a58136fa8d781f7
+      internalID: -645687969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_65
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 326
+        width: 20
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 094597b60b5ac8045a044d373890dcd7
+      internalID: 313265922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_66
+      rect:
+        serializedVersion: 2
+        x: 1596
+        y: 264
+        width: 63
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a03042f8d4223e4cb5fa696aa7d44ca
+      internalID: 948926486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_67
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 238
+        width: 17
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f3432968be97c14caa9ad28e867fe04
+      internalID: 1927074033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_68
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 205
+        width: 52
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d54e50c636f2ee4a9ce0f49ef5b4a60
+      internalID: 490624471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_69
+      rect:
+        serializedVersion: 2
+        x: 1660
+        y: 250
+        width: 44
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 849b5caf84802e440ad9dfaf41d97d5f
+      internalID: -2058524972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_70
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 228
+        width: 5
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 96fcc36d8aa24d64f9ae7bdd309eb937
+      internalID: 1286925197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_71
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 226
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 44b6285963c6f8845ad8c591a6102a85
+      internalID: 1654187801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_72
+      rect:
+        serializedVersion: 2
+        x: 815
+        y: 228
+        width: 4
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9965fa43d0407e6429d2e4e2971ad7f8
+      internalID: -692220533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_73
+      rect:
+        serializedVersion: 2
+        x: 862
+        y: 226
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5c06475ce89fdf64188ce3b947ce6be9
+      internalID: 239483822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_74
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 228
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f276cf94ae589754fb22595c6c790fe3
+      internalID: -1702690812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_75
+      rect:
+        serializedVersion: 2
+        x: 821
+        y: 215
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af2c92bb77aae084daaacf6a6596115c
+      internalID: -1494709398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_76
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 199
+        width: 18
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c5aeea3011739da41a076838ed909a8b
+      internalID: -1068399482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_77
+      rect:
+        serializedVersion: 2
+        x: 974
+        y: 216
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c772030c40933b4f820de5773259c73
+      internalID: 2094911639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_78
+      rect:
+        serializedVersion: 2
+        x: 846
+        y: 202
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7f62ab959f512c4c8f6eb7ef4c87d7c
+      internalID: 644466372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_79
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 185
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aaab4f9e214e2c54eb778e41291897ce
+      internalID: 129818468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_80
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 161
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 076f25513bfe6334d904eb5193322ab7
+      internalID: 1913557707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_81
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 103
+        width: 7
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c54ec79ee87a30541b4faeb0f8f1be0f
+      internalID: 2093613440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_82
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 97
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a03d3fcd7531cc1469196774b80b77ff
+      internalID: 1739294224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_83
+      rect:
+        serializedVersion: 2
+        x: 567
+        y: 99
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 320b4c200a4402e408979e5e69d4f8d9
+      internalID: -1391350935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_84
+      rect:
+        serializedVersion: 2
+        x: 586
+        y: 94
+        width: 21
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f18388a89c1d1ac4e870c3ac26211623
+      internalID: 1448317838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_85
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 105
+        width: 26
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0829efd7dddd164281fc3ab8ede5f24
+      internalID: 2109782490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_86
+      rect:
+        serializedVersion: 2
+        x: 1015
+        y: 105
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e36a51f23a756094a9768de56e667db0
+      internalID: 1853903225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_87
+      rect:
+        serializedVersion: 2
+        x: 1028
+        y: 95
+        width: 32
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2903322698636934c9335028221448c7
+      internalID: 1631865469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_88
+      rect:
+        serializedVersion: 2
+        x: 1077
+        y: 104
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 39722c85fad728646a22e02797a61880
+      internalID: 1445235519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_89
+      rect:
+        serializedVersion: 2
+        x: 1108
+        y: 99
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6cfbbe5a0efa9284d9c7c558884539de
+      internalID: 318586119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_90
+      rect:
+        serializedVersion: 2
+        x: 1170
+        y: 105
+        width: 5
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d162d78eb4c96d4a8fe6612d80524d9
+      internalID: -1099104555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_91
+      rect:
+        serializedVersion: 2
+        x: 1184
+        y: 99
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e9fe2729c633805499c1a7d0d8caa624
+      internalID: 2011702450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_92
+      rect:
+        serializedVersion: 2
+        x: 1204
+        y: 91
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 124d9fbb1c718444db390c2c07f8f132
+      internalID: -411785795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_93
+      rect:
+        serializedVersion: 2
+        x: 1213
+        y: 99
+        width: 5
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 03c371589704e2742a1857bdd7728923
+      internalID: -1053749354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_94
+      rect:
+        serializedVersion: 2
+        x: 1426
+        y: 101
+        width: 24
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b75784dcf1289a2438fd7c525b7055b7
+      internalID: -140769934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_95
+      rect:
+        serializedVersion: 2
+        x: 1450
+        y: 96
+        width: 38
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 889287b1d719ea7409cb22710659d2d7
+      internalID: -306522003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_96
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 99
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 02a3b6ae72759b34bbe6f4b98b5838f4
+      internalID: 1291878360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_97
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 87
+        width: 34
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 76602024f4d6e604f8726a2a94425ffc
+      internalID: -285015770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_98
+      rect:
+        serializedVersion: 2
+        x: 1079
+        y: 79
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d044ee1ec307ed46a0b7c1c34053422
+      internalID: -1862416028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_99
+      rect:
+        serializedVersion: 2
+        x: 1201
+        y: 89
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd58fa962dd93b543b3c18e05ea2a9be
+      internalID: 1255409737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_100
+      rect:
+        serializedVersion: 2
+        x: 581
+        y: 42
+        width: 56
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3f97bae197e5734585b38b3f12efc20
+      internalID: 1053230508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_101
+      rect:
+        serializedVersion: 2
+        x: 1317
+        y: 62
+        width: 22
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3725b5e3873e26240bf1a8eee7ba4762
+      internalID: -2144747575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_102
+      rect:
+        serializedVersion: 2
+        x: 1444
+        y: 81
+        width: 5
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd575a0a9e3327c42a6fb1fa3da46045
+      internalID: -181588285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_103
+      rect:
+        serializedVersion: 2
+        x: 1297
+        y: 55
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 66b325ef9e3cc8044964f272a9370060
+      internalID: -557756199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_104
+      rect:
+        serializedVersion: 2
+        x: 1307
+        y: 46
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 194546e7bfac0ce4fa9bb7e476ba8565
+      internalID: 1757156010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_105
+      rect:
+        serializedVersion: 2
+        x: 1339
+        y: 62
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ab42244db08218469df36ab12e2f46d
+      internalID: 1555294082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_106
+      rect:
+        serializedVersion: 2
+        x: 1337
+        y: 53
+        width: 4
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 008c281b68644804d861e4b34ba6c267
+      internalID: 1584649299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_107
+      rect:
+        serializedVersion: 2
+        x: 1390
+        y: 47
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f06bc94ae20cd1947a9333200fd68991
+      internalID: -282765018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_108
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 26
+        width: 32
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 565bbcb467231cb40aec89a5df46ef93
+      internalID: -1548086222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_109
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 33
+        width: 5
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a9029a761ba763244810833b876cec2a
+      internalID: 1367807711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_110
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 8
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1a2d03b0425d4b0498c1aed1bb17e5b9
+      internalID: -1612608137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Active and Inactive Crystal Icons_111
+      rect:
+        serializedVersion: 2
+        x: 1337
+        y: 3
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 181f3a37e7ce3d64db1cac34295e783a
+      internalID: 1111694704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Active and Inactive Crystal Icons_16: -1894800482
+      Active and Inactive Crystal Icons_65: 313265922
+      Active and Inactive Crystal Icons_99: 1255409737
+      Active and Inactive Crystal Icons_61: 43316408
+      Active and Inactive Crystal Icons_98: -1862416028
+      Active and Inactive Crystal Icons_59: -597495866
+      Active and Inactive Crystal Icons_29: 1821578893
+      Active and Inactive Crystal Icons_5: -1904312277
+      Active and Inactive Crystal Icons_9: -418085945
+      Active and Inactive Crystal Icons_60: 730645765
+      Active and Inactive Crystal Icons_110: -1612608137
+      Active and Inactive Crystal Icons_17: -173736209
+      Active and Inactive Crystal Icons_78: 644466372
+      Active and Inactive Crystal Icons_32: -1880654555
+      Active and Inactive Crystal Icons_100: 1053230508
+      Active and Inactive Crystal Icons_104: 1757156010
+      Active and Inactive Crystal Icons_94: -140769934
+      Active and Inactive Crystal Icons_79: 129818468
+      Active and Inactive Crystal Icons_76: -1068399482
+      Active and Inactive Crystal Icons_103: -557756199
+      Active and Inactive Crystal Icons_8: 804776636
+      Active and Inactive Crystal Icons_72: -692220533
+      Active and Inactive Crystal Icons_81: 2093613440
+      Active and Inactive Crystal Icons_38: 1882601880
+      Active and Inactive Crystal Icons_68: 490624471
+      Active and Inactive Crystal Icons_28: -1829478643
+      Active and Inactive Crystal Icons_34: -446608793
+      Active and Inactive Crystal Icons_37: 549446488
+      Active and Inactive Crystal Icons_23: 528193468
+      Active and Inactive Crystal Icons_64: -645687969
+      Active and Inactive Crystal Icons_101: -2144747575
+      Active and Inactive Crystal Icons_12: -934966026
+      Active and Inactive Crystal Icons_73: 239483822
+      Active and Inactive Crystal Icons_58: 912871503
+      Active and Inactive Crystal Icons_69: -2058524972
+      Active and Inactive Crystal Icons_54: -522646827
+      Active and Inactive Crystal Icons_83: -1391350935
+      Active and Inactive Crystal Icons_11: -7377681
+      Active and Inactive Crystal Icons_20: -1365599912
+      Active and Inactive Crystal Icons_90: -1099104555
+      Active and Inactive Crystal Icons_95: -306522003
+      Active and Inactive Crystal Icons_91: 2011702450
+      Active and Inactive Crystal Icons_86: 1853903225
+      Active and Inactive Crystal Icons_40: -1262572051
+      Active and Inactive Crystal Icons_75: -1494709398
+      Active and Inactive Crystal Icons_105: 1555294082
+      Active and Inactive Crystal Icons_7: -572632975
+      Active and Inactive Crystal Icons_4: -1117502579
+      Active and Inactive Crystal Icons_31: 1829183542
+      Active and Inactive Crystal Icons_96: 1291878360
+      Active and Inactive Crystal Icons_89: 318586119
+      Active and Inactive Crystal Icons_0: 1462855403
+      Active and Inactive Crystal Icons_45: -977250168
+      Active and Inactive Crystal Icons_74: -1702690812
+      Active and Inactive Crystal Icons_30: 76132794
+      Active and Inactive Crystal Icons_15: 1199771735
+      Active and Inactive Crystal Icons_106: 1584649299
+      Active and Inactive Crystal Icons_53: 1807230892
+      Active and Inactive Crystal Icons_57: -100204
+      Active and Inactive Crystal Icons_48: 1537772009
+      Active and Inactive Crystal Icons_93: -1053749354
+      Active and Inactive Crystal Icons_97: -285015770
+      Active and Inactive Crystal Icons_71: 1654187801
+      Active and Inactive Crystal Icons_107: -282765018
+      Active and Inactive Crystal Icons_92: -411785795
+      Active and Inactive Crystal Icons_111: 1111694704
+      Active and Inactive Crystal Icons_19: -1656020532
+      Active and Inactive Crystal Icons_25: -930043711
+      Active and Inactive Crystal Icons_85: 2109782490
+      Active and Inactive Crystal Icons_82: 1739294224
+      Active and Inactive Crystal Icons_50: -1154325490
+      Active and Inactive Crystal Icons_102: -181588285
+      Active and Inactive Crystal Icons_6: -2087616374
+      Active and Inactive Crystal Icons_46: 83295701
+      Active and Inactive Crystal Icons_84: 1448317838
+      Active and Inactive Crystal Icons_49: -1229569803
+      Active and Inactive Crystal Icons_2: 1151853523
+      Active and Inactive Crystal Icons_35: 1779426783
+      Active and Inactive Crystal Icons_36: -2027591237
+      Active and Inactive Crystal Icons_55: 716975729
+      Active and Inactive Crystal Icons_18: 12341563
+      Active and Inactive Crystal Icons_22: 1321165234
+      Active and Inactive Crystal Icons_56: 1811971637
+      Active and Inactive Crystal Icons_1: 67576613
+      Active and Inactive Crystal Icons_62: -1045146069
+      Active and Inactive Crystal Icons_66: 948926486
+      Active and Inactive Crystal Icons_70: 1286925197
+      Active and Inactive Crystal Icons_33: -2003481931
+      Active and Inactive Crystal Icons_42: -1074314672
+      Active and Inactive Crystal Icons_21: -1680582858
+      Active and Inactive Crystal Icons_43: 53104978
+      Active and Inactive Crystal Icons_77: 2094911639
+      Active and Inactive Crystal Icons_39: -791756357
+      Active and Inactive Crystal Icons_47: 1522577097
+      Active and Inactive Crystal Icons_14: 411920798
+      Active and Inactive Crystal Icons_3: -519459710
+      Active and Inactive Crystal Icons_109: 1367807711
+      Active and Inactive Crystal Icons_51: 1927657415
+      Active and Inactive Crystal Icons_63: -1147992497
+      Active and Inactive Crystal Icons_87: 1631865469
+      Active and Inactive Crystal Icons_13: 31592711
+      Active and Inactive Crystal Icons_24: -315410280
+      Active and Inactive Crystal Icons_41: -915208871
+      Active and Inactive Crystal Icons_44: 771089109
+      Active and Inactive Crystal Icons_52: -814030936
+      Active and Inactive Crystal Icons_26: -2043094963
+      Active and Inactive Crystal Icons_10: 357192120
+      Active and Inactive Crystal Icons_108: -1548086222
+      Active and Inactive Crystal Icons_80: 1913557707
+      Active and Inactive Crystal Icons_67: 1927074033
+      Active and Inactive Crystal Icons_88: 1445235519
+      Active and Inactive Crystal Icons_27: -1869590776
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

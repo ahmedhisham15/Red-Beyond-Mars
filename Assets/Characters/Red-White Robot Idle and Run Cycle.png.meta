@@ -1,0 +1,673 @@
+fileFormatVersion: 2
+guid: 1f4a1c3d6d3a54346936abd11e14d822
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 1154, y: 385, z: 856, w: 19}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Red-White Robot Idle and Run Cycle_0
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 366
+        width: 203
+        height: 342
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 14, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 53daac2d212942c4cbdc715136912101
+      internalID: 372451932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red-White Robot Idle and Run Cycle_1
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 579
+        width: 7
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7bc70407789b3df4a892d569e5896766
+      internalID: -1572636928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red-White Robot Idle and Run Cycle_2
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 356
+        width: 202
+        height: 352
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 43f7adafe1277c143aa38742ed6abd7e
+      internalID: 621091267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red-White Robot Idle and Run Cycle_3
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 583
+        width: 5
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bd0617300fc14aa418bd1fd72dde5ed6
+      internalID: 1392628456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red-White Robot Idle and Run Cycle_4
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 579
+        width: 41
+        height: 45
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 94969d654c106e84da3c1e0138fb4c9e
+      internalID: -2123337645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red-White Robot Idle and Run Cycle_5
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 386
+        width: 218
+        height: 321
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dfde77c15c112e440b03fc21cb41cfbb
+      internalID: 1553780496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red-White Robot Idle and Run Cycle_6
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 370
+        width: 256
+        height: 337
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3449c0f0af99a1f4ba6c8a684b536b91
+      internalID: 1794366110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red-White Robot Idle and Run Cycle_7
+      rect:
+        serializedVersion: 2
+        x: 1119
+        y: 384
+        width: 255
+        height: 340
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 23, y: 0, z: 39, w: 15}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cbc1cb1f80b090a43962e3f645ae8422
+      internalID: -458407889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red-White Robot Idle and Run Cycle_8
+      rect:
+        serializedVersion: 2
+        x: 1397
+        y: 366
+        width: 233
+        height: 341
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5090b2eabf6ca264894b9200cdc92109
+      internalID: -1950643266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red-White Robot Idle and Run Cycle_9
+      rect:
+        serializedVersion: 2
+        x: 1652
+        y: 381
+        width: 224
+        height: 327
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a150abef67c22c948a3c00d9ce286d0f
+      internalID: 989461920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red-White Robot Idle and Run Cycle_10
+      rect:
+        serializedVersion: 2
+        x: 1924
+        y: 384
+        width: 216
+        height: 323
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 094361e01d2c5734cabc27455f9c4004
+      internalID: 689403480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red-White Robot Idle and Run Cycle_11
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 569
+        width: 5
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c35b617d5097f64a8bee68e6e6cfaba
+      internalID: 1228284414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red-White Robot Idle and Run Cycle_12
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 563
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 021a1de36186cda45a4e32fa3fc8acfd
+      internalID: 859893932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red-White Robot Idle and Run Cycle_13
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 436
+        width: 4
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7aecffbc953c145468d00ccf69a7d113
+      internalID: 388060186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red-White Robot Idle and Run Cycle_14
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 420
+        width: 15
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7535d0db6a6d67e47acdf046c6b87460
+      internalID: -910050790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red-White Robot Idle and Run Cycle_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 276
+        height: 345
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 14007b3a09e6a734c97568aa932a0317
+      internalID: -750017832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red-White Robot Idle and Run Cycle_16
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 32
+        width: 250
+        height: 330
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ed63c3860a4baa449120b2671fc1ce0
+      internalID: 1310053694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red-White Robot Idle and Run Cycle_17
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 46
+        width: 306
+        height: 316
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 404de42f342fd6648b9fc8b53810306b
+      internalID: -1136777836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red-White Robot Idle and Run Cycle_18
+      rect:
+        serializedVersion: 2
+        x: 1117
+        y: 0
+        width: 240
+        height: 359
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 71d95cb63631fba44820071c03dfb9cc
+      internalID: 195343500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red-White Robot Idle and Run Cycle_19
+      rect:
+        serializedVersion: 2
+        x: 1658
+        y: 0
+        width: 231
+        height: 349
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1a4386033c1bb4f4989749d9ea68bafc
+      internalID: -1820113475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red-White Robot Idle and Run Cycle_20
+      rect:
+        serializedVersion: 2
+        x: 1722
+        y: 339
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 577bf8fbf3f829340bb5828d0c416e3b
+      internalID: 419813454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red-White Robot Idle and Run Cycle_21
+      rect:
+        serializedVersion: 2
+        x: 1928
+        y: 20
+        width: 215
+        height: 328
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d1258aefbd3812489b8395f304e1df7
+      internalID: 417329654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red-White Robot Idle and Run Cycle_22
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 96
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e292a6d8b63cbb46bd0b837d6ac33a0
+      internalID: 1324642321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red-White Robot Idle and Run Cycle_23
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 24
+        width: 242
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c64dfa86db359f341b637f4a4a92fc68
+      internalID: 1968610920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red-White Robot Idle and Run Cycle_24
+      rect:
+        serializedVersion: 2
+        x: 1395
+        y: 16
+        width: 230
+        height: 321
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3595328fcba6cdc42808ff7f9d7fa81e
+      internalID: -219182736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 1537655665
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Red-White Robot Idle and Run Cycle_3: 1392628456
+      Red-White Robot Idle and Run Cycle_10: 689403480
+      Red-White Robot Idle and Run Cycle_19: -1820113475
+      Red-White Robot Idle and Run Cycle_16: 1310053694
+      Red-White Robot Idle and Run Cycle_1: -1572636928
+      Red-White Robot Idle and Run Cycle_4: -2123337645
+      Red-White Robot Idle and Run Cycle_2: 621091267
+      Red-White Robot Idle and Run Cycle_7: -458407889
+      Red-White Robot Idle and Run Cycle_0: 372451932
+      Red-White Robot Idle and Run Cycle_11: 1228284414
+      Red-White Robot Idle and Run Cycle_17: -1136777836
+      Red-White Robot Idle and Run Cycle_21: 417329654
+      Red-White Robot Idle and Run Cycle_23: 1968610920
+      Red-White Robot Idle and Run Cycle_24: -219182736
+      Red-White Robot Idle and Run Cycle_6: 1794366110
+      Red-White Robot Idle and Run Cycle_5: 1553780496
+      Red-White Robot Idle and Run Cycle_18: 195343500
+      Red-White Robot Idle and Run Cycle_20: 419813454
+      Red-White Robot Idle and Run Cycle_22: 1324642321
+      Red-White Robot Idle and Run Cycle_13: 388060186
+      Red-White Robot Idle and Run Cycle_8: -1950643266
+      Red-White Robot Idle and Run Cycle_14: -910050790
+      Red-White Robot Idle and Run Cycle_15: -750017832
+      Red-White Robot Idle and Run Cycle_9: 989461920
+      Red-White Robot Idle and Run Cycle_12: 859893932
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
